@@ -1,0 +1,51 @@
+{
+  "name": "ts-demo",
+  "version": "1.0.0",
+  "description": "OpenAI Agents SDK TypeScript CLI lessons",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx src/main.ts",
+    "lesson:01": "tsx src/lessons/01-basic-agent.ts",
+    "lesson:02": "tsx src/lessons/02-function-tool.ts",
+    "lesson:03": "tsx src/lessons/03-structured-output.ts",
+    "lesson:04": "tsx src/lessons/04-handoffs.ts",
+    "lesson:05": "tsx src/lessons/05-guardrails.ts",
+    "lesson:06": "tsx src/lessons/06-tracing.ts",
+    "lesson:07": "tsx src/lessons/07-responses-style.ts",
+    "lesson:08": "tsx src/lessons/08-agent-as-tool.ts",
+    "lesson:09": "tsx src/lessons/09-session-memory.ts",
+    "lesson:10": "tsx src/lessons/10-streaming-output.ts",
+    "lesson:11": "tsx src/lessons/11-tool-error-handling.ts",
+    "lesson:12": "tsx src/lessons/12-context-enabled-tools.ts",
+    "lesson:13": "tsx src/lessons/13-run-items-debug.ts",
+    "lesson:14": "tsx src/lessons/14-latency-diagnostics.ts",
+    "lesson:15": "tsx src/lessons/15-accuracy-eval.ts",
+    "lesson:16": "tsx src/lessons/16-prompt-tuning.ts",
+    "lesson:17": "tsx src/lessons/17-reduce-unnecessary-tools.ts",
+    "lesson:18": "tsx src/lessons/18-grounded-accuracy-check.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.1.0",
+      "onFail": "download"
+    }
+  },
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^25.6.2",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "@openai/agents": "^0.11.3",
+    "dotenv": "^17.4.2",
+    "openai": "^6.37.0",
+    "zod": "^4.4.3"
+  }
+}
